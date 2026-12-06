@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:30:43.303Z",
+  "updated": "2026-12-06T04:29:26.846Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -1199,16 +1199,6 @@
         "category": "entertainment"
       },
       {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Entertainment\",13eme Rue",
-        "logo": "https://i.imgur.com/k0DCMTL.png",
-        "id": "13emeRue.fr@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://192.99.186.30/stream/251/index.m3u8",
-        "category": "entertainment"
-      },
-      {
         "name": "13 Realities (1080p)",
         "logo": "https://i.imgur.com/m0SuwMU.png",
         "id": "13Realities.cl@SD",
@@ -1246,6 +1236,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://30a-tv.com/sidewalks.m3u8",
+        "category": "entertainment"
+      },
+      {
+        "name": "30A Television Channel (720p)",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHiYfIB01K44LIBG81aEGAmDuIWw8MA0f2w&s",
+        "id": "30ATelevisionChannel.us@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://30a-tv.com/feeds/masters/30atv.m3u8",
         "category": "entertainment"
       },
       {
@@ -2561,6 +2561,15 @@
         "category": "kids"
       },
       {
+        "name": "Miraculous: Tales of Ladybug & Cat Noir",
+        "url": "https://www.themoviedb.org/tv/65334",
+        "logo": "https://image.tmdb.org/t/p/w92/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
+        "desc": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes ",
+        "source": "tmdb",
+        "type": "info",
+        "category": "kids"
+      },
+      {
         "name": "Sítio do Picapau Amarelo",
         "url": "https://www.themoviedb.org/tv/42680",
         "logo": "https://image.tmdb.org/t/p/w92/bEY82X0bFLUJxIOFWLumjCZJQAb.jpg",
@@ -2595,15 +2604,6 @@
         "source": "tmdb",
         "type": "info",
         "category": "kids"
-      },
-      {
-        "name": "Miraculous: Tales of Ladybug & Cat Noir",
-        "url": "https://www.themoviedb.org/tv/65334",
-        "logo": "https://image.tmdb.org/t/p/w92/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
-        "desc": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes ",
-        "source": "tmdb",
-        "type": "info",
-        "category": "kids"
       }
     ],
     "animation": [
@@ -2625,6 +2625,56 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8",
+        "category": "animation"
+      },
+      {
+        "name": "Adult Swim Primal (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/fRysIrL.png",
+        "id": "AdultSwimPrimal.us@SD",
+        "group": "Animation",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8",
+        "category": "animation"
+      },
+      {
+        "name": "Adult Swim Rick and Morty (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/uPV5CT1.png",
+        "id": "AdultSwimRickandMorty.us@SD",
+        "group": "Animation",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8",
+        "category": "animation"
+      },
+      {
+        "name": "Adult Swim Robot Chicken (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/E6EJ14j.png",
+        "id": "AdultSwimRobotChicken.us@SD",
+        "group": "Animation",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8",
+        "category": "animation"
+      },
+      {
+        "name": "Adult Swim Samurai Jack (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/UOZ4VTH.png",
+        "id": "AdultSwimSamuraiJack.us@SD",
+        "group": "Animation",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8",
+        "category": "animation"
+      },
+      {
+        "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/ZwNmt8Y.png",
+        "id": "AdultSwimTheVentureBros.us@SD",
+        "group": "Animation",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8",
         "category": "animation"
       },
       {
@@ -2705,56 +2755,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8",
-        "category": "animation"
-      },
-      {
-        "name": "DreamWorks Channel Asia (1080p)",
-        "logo": "https://i.imgur.com/mZnH8ep.png",
-        "id": "DreamWorksChannelAsia.us@SD",
-        "group": "Animation",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://cdn12.178.indevs.in/163189/dreamworks",
-        "category": "animation"
-      },
-      {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Animation\",DreamWorks Channel Latin America (1080p)",
-        "logo": "https://i.imgur.com/mZnH8ep.png",
-        "id": "DreamWorksChannelLatinAmerica.us@Panregional",
-        "group": "Animation",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://barinaslive1.boldmss.com/DREAMWORKS/DREAMWORKS.isml/index.m3u8",
-        "category": "animation"
-      },
-      {
-        "name": "Dreiko TV (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/k8U0e0b.png",
-        "id": "DreikoTV.pa@SD",
-        "group": "Animation",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://cloudvideo.servers10.com:8081/8020/index.m3u8",
-        "category": "animation"
-      },
-      {
-        "name": "EnerGeek (1080p) [Geo-blocked]",
-        "logo": "https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png",
-        "id": "EnerGeek.cl@HD",
-        "group": "Animation",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26",
-        "category": "animation"
-      },
-      {
-        "name": "EnerGeek FAN (720p) [Geo-blocked]",
-        "logo": "https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png",
-        "id": "EnerGeekFAN.cl@SD",
-        "group": "Animation",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
         "category": "animation"
       },
       {
