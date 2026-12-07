@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:40:37.077Z",
+  "updated": "2026-12-07T04:50:09.438Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -1199,6 +1199,16 @@
         "category": "entertainment"
       },
       {
+        "name": "13eme Rue (1080p)",
+        "logo": "https://i.imgur.com/k0DCMTL.png",
+        "id": "13emeRue.fr@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://92.5.166.217:3000/direct/1295685361",
+        "category": "entertainment"
+      },
+      {
         "name": "13 Realities (1080p)",
         "logo": "https://i.imgur.com/m0SuwMU.png",
         "id": "13Realities.cl@SD",
@@ -1236,16 +1246,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://30a-tv.com/sidewalks.m3u8",
-        "category": "entertainment"
-      },
-      {
-        "name": "30A Television Channel (720p)",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHiYfIB01K44LIBG81aEGAmDuIWw8MA0f2w&s",
-        "id": "30ATelevisionChannel.us@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://30a-tv.com/feeds/masters/30atv.m3u8",
         "category": "entertainment"
       },
       {
@@ -2494,6 +2494,16 @@
         "category": "kids"
       },
       {
+        "name": "ANTENNA Kids",
+        "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png",
+        "id": "ANTENNAKids.ru@HD",
+        "group": "Kids",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://live.antenna-tv.com/detskoe/index.m3u8",
+        "category": "kids"
+      },
+      {
         "name": "Aqlvoy (1080p)",
         "logo": "https://i.imgur.com/ekF5cAi.png",
         "id": "Aqlvoy.uz@SD",
@@ -2521,16 +2531,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
-        "category": "kids"
-      },
-      {
-        "name": "Avatar: A lenda de Aang",
-        "logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",
-        "id": "AvatarAlendadeAang.us@BR",
-        "group": "Kids",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8",
         "category": "kids"
       },
       {
@@ -2748,13 +2748,13 @@
         "category": "animation"
       },
       {
-        "name": "Crunchyroll (720p)",
-        "logo": "https://i.imgur.com/2FlIQUO.png",
-        "id": "Crunchyroll.us@SD",
+        "name": "ANTENNA Anime",
+        "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png",
+        "id": "ANTENNAAnime.ru@HD",
         "group": "Animation",
         "source": "iptv-org",
         "type": "live",
-        "url": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8",
+        "url": "https://live.antenna-tv.com/anime/index.m3u8",
         "category": "animation"
       },
       {
