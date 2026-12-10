@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:30:42.925Z",
+  "updated": "2026-12-10T11:44:21.067Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -1706,16 +1706,6 @@
         "category": "travel"
       },
       {
-        "name": "Glazami Turista (576i)",
-        "logo": "https://i.imgur.com/GXJKWdy.png",
-        "id": "GlazamiTurista.ru@SD",
-        "group": "Travel",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8",
-        "category": "travel"
-      },
-      {
         "name": "GoTraveler (1080p) [Geo-blocked]",
         "logo": "https://i.imgur.com/IaRcN1G.png",
         "id": "GoTraveler.us@SD",
@@ -1773,6 +1763,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
+        "category": "travel"
+      },
+      {
+        "name": "Maldives TV (720p)",
+        "logo": "https://i.imgur.com/Zl2FmFC.png",
+        "id": "MaldivesTV.mv@SD",
+        "group": "Travel",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://lana.psm.mv/live/mtv.m3u8",
         "category": "travel"
       }
     ],
@@ -2504,16 +2504,6 @@
         "category": "kids"
       },
       {
-        "name": "Aqlvoy (1080p)",
-        "logo": "https://i.imgur.com/ekF5cAi.png",
-        "id": "Aqlvoy.uz@SD",
-        "group": "Kids",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
-        "category": "kids"
-      },
-      {
         "name": "Arutz HaYeladim (720p)",
         "logo": "https://i.imgur.com/n1KusFW.png",
         "id": "ArutzHaYeladim.il@SD",
@@ -2531,6 +2521,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+        "category": "kids"
+      },
+      {
+        "name": "Avatar: A lenda de Aang",
+        "logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",
+        "id": "AvatarAlendadeAang.us@BR",
+        "group": "Kids",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8",
         "category": "kids"
       },
       {
