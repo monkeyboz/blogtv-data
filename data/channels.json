@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:33:47.991Z",
+  "updated": "2026-12-18T02:54:09.184Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -1052,19 +1052,19 @@
         "category": "music"
       },
       {
-        "name": "Rin-ne",
-        "url": "https://www.themoviedb.org/tv/62601",
-        "logo": "https://image.tmdb.org/t/p/w92/aWTAIftIb2pEnOPyXRDgpscJOKK.jpg",
-        "desc": "As a child Sakura Mamiya mysteriously disappeared in the woods behind her grandma's home. She returned whole and healthy",
+        "name": "Potato Star 2013QR3",
+        "url": "https://www.themoviedb.org/tv/64770",
+        "logo": "https://image.tmdb.org/t/p/w92/8HLs1vyor0iHcKKHosrtxWfG8LL.jpg",
+        "desc": "A mysterious asteroid crash-lands on Earth in 2013 and causes all sorts of weird things to start happening, specifically",
         "source": "tmdb",
         "type": "info",
         "category": "music"
       },
       {
-        "name": "Potato Star 2013QR3",
-        "url": "https://www.themoviedb.org/tv/64770",
-        "logo": "https://image.tmdb.org/t/p/w92/8HLs1vyor0iHcKKHosrtxWfG8LL.jpg",
-        "desc": "A mysterious asteroid crash-lands on Earth in 2013 and causes all sorts of weird things to start happening, specifically",
+        "name": "Rin-ne",
+        "url": "https://www.themoviedb.org/tv/62601",
+        "logo": "https://image.tmdb.org/t/p/w92/aWTAIftIb2pEnOPyXRDgpscJOKK.jpg",
+        "desc": "As a child Sakura Mamiya mysteriously disappeared in the woods behind her grandma's home. She returned whole and healthy",
         "source": "tmdb",
         "type": "info",
         "category": "music"
@@ -1179,16 +1179,6 @@
         "category": "entertainment"
       },
       {
-        "name": "13E (720p)",
-        "logo": "https://i.imgur.com/utI1tJV.png",
-        "id": "13E.cl@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
-        "category": "entertainment"
-      },
-      {
         "name": "13eme Rue (1080p)",
         "logo": "https://i.imgur.com/k0DCMTL.png",
         "id": "13emeRue.fr@SD",
@@ -1219,13 +1209,13 @@
         "category": "entertainment"
       },
       {
-        "name": "20 [Geo-blocked]",
+        "name": "20 (1080p) [Geo-blocked]",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png",
         "id": "20.it@SD",
         "group": "Entertainment",
         "source": "iptv-org",
         "type": "live",
-        "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(lb)/index.m3u8",
+        "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
         "category": "entertainment"
       },
       {
@@ -1249,6 +1239,16 @@
         "category": "entertainment"
       },
       {
+        "name": "60 Days In by A&E (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg",
+        "id": "60DaysInbyAE.us@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://jmp2.uk/stvp-USBD42000073E",
+        "category": "entertainment"
+      },
+      {
         "name": "9Life (720p) [Geo-blocked]",
         "logo": "https://i.imgur.com/HlJOrGI.png",
         "id": "9Life.au@Sydney",
@@ -1256,16 +1256,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8",
-        "category": "entertainment"
-      },
-      {
-        "name": "13P (720p)",
-        "logo": "https://i.imgur.com/R6D228s.png",
-        "id": "13P.cl@SD",
-        "group": "Lifestyle",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
         "category": "entertainment"
       },
       {
@@ -1396,6 +1386,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8",
+        "category": "entertainment"
+      },
+      {
+        "name": "Better Health TV (480p)",
+        "logo": "https://i.imgur.com/qnwJiji.png",
+        "id": "BetterHealthTV.us@SD",
+        "group": "Lifestyle",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://tgn.bozztv.com/betterlife/betterhealth/betterhealth/index.m3u8",
         "category": "entertainment"
       },
       {
@@ -1484,16 +1484,6 @@
         "category": "cooking"
       },
       {
-        "name": "13P (720p)",
-        "logo": "https://i.imgur.com/R6D228s.png",
-        "id": "13P.cl@SD",
-        "group": "Lifestyle",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
-        "category": "cooking"
-      },
-      {
         "name": "30A Luxe Life Discovered (720p)",
         "logo": "https://m.media-amazon.com/images/I/51FJ5A0mEyL.jpg",
         "id": "30ALuxeLifeDiscovered.us@SD",
@@ -1621,6 +1611,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8",
+        "category": "cooking"
+      },
+      {
+        "name": "Better Health TV (480p)",
+        "logo": "https://i.imgur.com/qnwJiji.png",
+        "id": "BetterHealthTV.us@SD",
+        "group": "Lifestyle",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://tgn.bozztv.com/betterlife/betterhealth/betterhealth/index.m3u8",
         "category": "cooking"
       }
     ],
@@ -2242,16 +2242,6 @@
         "category": "health"
       },
       {
-        "name": "13P (720p)",
-        "logo": "https://i.imgur.com/R6D228s.png",
-        "id": "13P.cl@SD",
-        "group": "Lifestyle",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
-        "category": "health"
-      },
-      {
         "name": "30A Luxe Life Discovered (720p)",
         "logo": "https://m.media-amazon.com/images/I/51FJ5A0mEyL.jpg",
         "id": "30ALuxeLifeDiscovered.us@SD",
@@ -2379,6 +2369,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8",
+        "category": "health"
+      },
+      {
+        "name": "Better Health TV (480p)",
+        "logo": "https://i.imgur.com/qnwJiji.png",
+        "id": "BetterHealthTV.us@SD",
+        "group": "Lifestyle",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://tgn.bozztv.com/betterlife/betterhealth/betterhealth/index.m3u8",
         "category": "health"
       }
     ],
@@ -2524,13 +2524,13 @@
         "category": "kids"
       },
       {
-        "name": "Arutz HaYeladim (720p)",
-        "logo": "https://i.imgur.com/n1KusFW.png",
-        "id": "ArutzHaYeladim.il@SD",
+        "name": "Arutz HaKochavim",
+        "logo": "https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png",
+        "id": "ArutzHaKochavim.il@SD",
         "group": "Kids",
         "source": "iptv-org",
         "type": "live",
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8",
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8",
         "category": "kids"
       },
       {
