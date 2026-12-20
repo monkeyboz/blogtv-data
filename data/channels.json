@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:38:19.562Z",
+  "updated": "2026-12-20T02:32:47.348Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -823,6 +823,16 @@
         "category": "sports"
       },
       {
+        "name": "ACC Network (1080p)",
+        "logo": "https://i.imgur.com/TpCkbkT.png",
+        "id": "ACCNetwork.us@SD",
+        "group": "Sports",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
+        "category": "sports"
+      },
+      {
         "name": "ACI Sport TV SD (1080p)",
         "logo": "https://i.imgur.com/U8cHMOt.png",
         "id": "ACISportTV.it@SD",
@@ -861,16 +871,6 @@
         "type": "live",
         "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx",
         "category": "sports"
-      },
-      {
-        "name": "Alkass Eight (1080p)",
-        "logo": "https://i.imgur.com/ADQkn9l.png",
-        "id": "AlkassEight.qa@SD",
-        "group": "Sports",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
-        "category": "sports"
       }
     ],
     "music": [
@@ -892,16 +892,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd",
-        "category": "music"
-      },
-      {
-        "name": "4 Fun Dance",
-        "logo": "https://i.imgur.com/ZEWHe1B.png",
-        "id": "4FunDance.pl@SD",
-        "group": "Music",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://92.114.85.87:8018/play/a00k/index.m3u8",
         "category": "music"
       },
       {
@@ -1022,6 +1012,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8",
+        "category": "music"
+      },
+      {
+        "name": "15+ Music (1080p)",
+        "logo": "https://i.imgur.com/kj21hwd.png",
+        "id": "15PlusMusic.ru@HD",
+        "group": "Music",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8",
         "category": "music"
       },
       {
