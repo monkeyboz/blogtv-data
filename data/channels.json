@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:16:18.440Z",
+  "updated": "2026-12-20T16:24:06.998Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -542,19 +542,19 @@
         "category": "science"
       },
       {
-        "name": "Unanswered Questions",
-        "url": "https://www.themoviedb.org/tv/66130",
-        "logo": "https://image.tmdb.org/t/p/w92/2DTX7FmDFjF8lPKGfWltM6dT1yb.jpg",
-        "desc": "A current affairs/journalism program that investigates unsolved cases and looks into various problems in society, religi",
+        "name": "Frontline",
+        "url": "https://www.themoviedb.org/tv/4384",
+        "logo": "https://image.tmdb.org/t/p/w92/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
+        "desc": "Since it began in 1983, Frontline has been airing public-affairs documentaries that explore a wide scope of the complex ",
         "source": "tmdb",
         "type": "info",
         "category": "science"
       },
       {
-        "name": "Frontline",
-        "url": "https://www.themoviedb.org/tv/4384",
-        "logo": "https://image.tmdb.org/t/p/w92/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
-        "desc": "Since it began in 1983, Frontline has been airing public-affairs documentaries that explore a wide scope of the complex ",
+        "name": "Horizon",
+        "url": "https://www.themoviedb.org/tv/1966",
+        "logo": "https://image.tmdb.org/t/p/w92/uX8pic7asQBdnwMB9QjPvTsn1Dw.jpg",
+        "desc": "Horizon tells amazing science stories, unravels mysteries and reveals worlds you've never seen before.",
         "source": "tmdb",
         "type": "info",
         "category": "science"
