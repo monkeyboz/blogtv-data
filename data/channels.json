@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:49:38.437Z",
+  "updated": "2026-12-21T02:50:52.533Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -214,6 +214,16 @@
         "category": "news"
       },
       {
+        "name": "2M MENA (576p)",
+        "logo": "https://i.imgur.com/PJYTfHi.png",
+        "id": "2MMENA.ma@SD",
+        "group": "General",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
+        "category": "news"
+      },
+      {
         "name": "2M Monde (360p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@SD",
@@ -291,16 +301,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://316hls.wns.live/hls/stream.m3u8",
-        "category": "news"
-      },
-      {
-        "name": "5tv (608p)",
-        "logo": "https://i.imgur.com/mSn7ACs.png",
-        "id": "5tv.ar@SD",
-        "group": "General",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
         "category": "news"
       },
       {
@@ -1988,6 +1988,16 @@
         "category": "politics"
       },
       {
+        "name": "2M MENA (576p)",
+        "logo": "https://i.imgur.com/PJYTfHi.png",
+        "id": "2MMENA.ma@SD",
+        "group": "General",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
+        "category": "politics"
+      },
+      {
         "name": "2M Monde (360p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@SD",
@@ -2065,16 +2075,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://316hls.wns.live/hls/stream.m3u8",
-        "category": "politics"
-      },
-      {
-        "name": "5tv (608p)",
-        "logo": "https://i.imgur.com/mSn7ACs.png",
-        "id": "5tv.ar@SD",
-        "group": "General",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
         "category": "politics"
       }
     ],
@@ -2803,19 +2803,19 @@
         "category": "animation"
       },
       {
-        "name": "American Dad!",
-        "url": "https://www.themoviedb.org/tv/1433",
-        "logo": "https://image.tmdb.org/t/p/w92/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
-        "desc": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and",
+        "name": "Pokémon",
+        "url": "https://www.themoviedb.org/tv/60572",
+        "logo": "https://image.tmdb.org/t/p/w92/6SltxNQn0MR4PfimSAU07APqgvx.jpg",
+        "desc": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challen",
         "source": "tmdb",
         "type": "info",
         "category": "animation"
       },
       {
-        "name": "Pokémon",
-        "url": "https://www.themoviedb.org/tv/60572",
-        "logo": "https://image.tmdb.org/t/p/w92/6SltxNQn0MR4PfimSAU07APqgvx.jpg",
-        "desc": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challen",
+        "name": "American Dad!",
+        "url": "https://www.themoviedb.org/tv/1433",
+        "logo": "https://image.tmdb.org/t/p/w92/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
+        "desc": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and",
         "source": "tmdb",
         "type": "info",
         "category": "animation"
@@ -2889,6 +2889,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "http://185.9.2.18/chid_218/index.m3u8",
+        "category": "general"
+      },
+      {
+        "name": "2M MENA (576p)",
+        "logo": "https://i.imgur.com/PJYTfHi.png",
+        "id": "2MMENA.ma@SD",
+        "group": "General",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
         "category": "general"
       },
       {
@@ -2969,16 +2979,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://316hls.wns.live/hls/stream.m3u8",
-        "category": "general"
-      },
-      {
-        "name": "5tv (608p)",
-        "logo": "https://i.imgur.com/mSn7ACs.png",
-        "id": "5tv.ar@SD",
-        "group": "General",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
         "category": "general"
       }
     ]
