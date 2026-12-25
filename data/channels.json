@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:15:46.798Z",
+  "updated": "2026-12-25T03:36:04.364Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -1199,6 +1199,16 @@
         "category": "entertainment"
       },
       {
+        "name": "13 Ulica (1080p)",
+        "logo": "https://i.imgur.com/0gCNnLq.png",
+        "id": "13Ulica.pl@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8",
+        "category": "entertainment"
+      },
+      {
         "name": "16 Anni e Incinta",
         "logo": "https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png",
         "id": "16AnnieIncinta.de@IT",
@@ -1236,16 +1246,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://30a-tv.com/feeds/masters/30atv.m3u8",
-        "category": "entertainment"
-      },
-      {
-        "name": "60 Days In by A&E (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg",
-        "id": "60DaysInbyAE.us@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://jmp2.uk/stvp-USBD42000073E",
         "category": "entertainment"
       },
       {
