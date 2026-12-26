@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:14:25.270Z",
+  "updated": "2026-12-26T03:32:46.233Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -244,7 +244,7 @@
         "category": "news"
       },
       {
-        "name": "2M Monde HD",
+        "name": "2M Monde HD (540p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@HD",
         "group": "General",
@@ -2018,7 +2018,7 @@
         "category": "politics"
       },
       {
-        "name": "2M Monde HD",
+        "name": "2M Monde HD (540p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@HD",
         "group": "General",
@@ -2922,7 +2922,7 @@
         "category": "general"
       },
       {
-        "name": "2M Monde HD",
+        "name": "2M Monde HD (540p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@HD",
         "group": "General",
