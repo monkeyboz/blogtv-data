@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-26T21:08:16.224Z",
+  "updated": "2026-12-27T03:00:34.315Z",
   "version": "1.0",
   "categories": {
     "news": [
-      {
-        "name": "2GB (1080p)",
-        "logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
-        "id": "2GB.au@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
-        "category": "news"
-      },
-      {
-        "name": "3AW (1080p)",
-        "logo": "https://i.imgur.com/Z4MdB0S.png",
-        "id": "3AW.au@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
-        "category": "news"
-      },
       {
         "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
         "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
@@ -41,16 +21,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
-        "category": "news"
-      },
-      {
-        "name": "6PR (1080p)",
-        "logo": "https://i.imgur.com/Q9iCxg1.png",
-        "id": "6PR.au@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
         "category": "news"
       },
       {
@@ -151,6 +121,36 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8",
+        "category": "news"
+      },
+      {
+        "name": "24 News HD",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png",
+        "id": "24NewsHD.pk@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
+        "category": "news"
+      },
+      {
+        "name": "24 TV (1080p)",
+        "logo": "https://i.imgur.com/8FO41es.png",
+        "id": "24TV.tr@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+        "category": "news"
+      },
+      {
+        "name": "30A Lionel Nation",
+        "logo": "https://m.media-amazon.com/images/I/71dgsQwVcNL.png",
+        "id": "30ALionelNation.us@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://30a-tv.com/ln.m3u8",
         "category": "news"
       },
       {
@@ -1778,26 +1778,6 @@
     ],
     "politics": [
       {
-        "name": "2GB (1080p)",
-        "logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
-        "id": "2GB.au@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
-        "category": "politics"
-      },
-      {
-        "name": "3AW (1080p)",
-        "logo": "https://i.imgur.com/Z4MdB0S.png",
-        "id": "3AW.au@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
-        "category": "politics"
-      },
-      {
         "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
         "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
         "id": "4DmasNoticiasTV.py@SD",
@@ -1815,16 +1795,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
-        "category": "politics"
-      },
-      {
-        "name": "6PR (1080p)",
-        "logo": "https://i.imgur.com/Q9iCxg1.png",
-        "id": "6PR.au@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
         "category": "politics"
       },
       {
@@ -1925,6 +1895,36 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8",
+        "category": "politics"
+      },
+      {
+        "name": "24 News HD",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png",
+        "id": "24NewsHD.pk@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
+        "category": "politics"
+      },
+      {
+        "name": "24 TV (1080p)",
+        "logo": "https://i.imgur.com/8FO41es.png",
+        "id": "24TV.tr@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+        "category": "politics"
+      },
+      {
+        "name": "30A Lionel Nation",
+        "logo": "https://m.media-amazon.com/images/I/71dgsQwVcNL.png",
+        "id": "30ALionelNation.us@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://30a-tv.com/ln.m3u8",
         "category": "politics"
       },
       {
