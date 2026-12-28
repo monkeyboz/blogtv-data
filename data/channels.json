@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:37:26.997Z",
+  "updated": "2026-12-28T03:35:16.698Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -214,16 +214,6 @@
         "category": "news"
       },
       {
-        "name": "2M MENA (576p)",
-        "logo": "https://i.imgur.com/PJYTfHi.png",
-        "id": "2MMENA.ma@SD",
-        "group": "General",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
-        "category": "news"
-      },
-      {
         "name": "2M Monde (360p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@SD",
@@ -301,6 +291,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://316hls.wns.live/hls/stream.m3u8",
+        "category": "news"
+      },
+      {
+        "name": "5tv (608p)",
+        "logo": "https://i.imgur.com/mSn7ACs.png",
+        "id": "5tv.ar@SD",
+        "group": "General",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
         "category": "news"
       },
       {
@@ -1199,16 +1199,6 @@
         "category": "entertainment"
       },
       {
-        "name": "13 Ulica (1080p)",
-        "logo": "https://i.imgur.com/0gCNnLq.png",
-        "id": "13Ulica.pl@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8",
-        "category": "entertainment"
-      },
-      {
         "name": "16 Anni e Incinta",
         "logo": "https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png",
         "id": "16AnnieIncinta.de@IT",
@@ -1246,6 +1236,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://30a-tv.com/feeds/masters/30atv.m3u8",
+        "category": "entertainment"
+      },
+      {
+        "name": "60 Days In by A&E (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg",
+        "id": "60DaysInbyAE.us@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://jmp2.uk/stvp-USBD42000073E",
         "category": "entertainment"
       },
       {
@@ -1988,16 +1988,6 @@
         "category": "politics"
       },
       {
-        "name": "2M MENA (576p)",
-        "logo": "https://i.imgur.com/PJYTfHi.png",
-        "id": "2MMENA.ma@SD",
-        "group": "General",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
-        "category": "politics"
-      },
-      {
         "name": "2M Monde (360p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@SD",
@@ -2075,6 +2065,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://316hls.wns.live/hls/stream.m3u8",
+        "category": "politics"
+      },
+      {
+        "name": "5tv (608p)",
+        "logo": "https://i.imgur.com/mSn7ACs.png",
+        "id": "5tv.ar@SD",
+        "group": "General",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
         "category": "politics"
       }
     ],
@@ -2394,16 +2394,6 @@
         "category": "kids"
       },
       {
-        "name": "4Kids TV (1080p)",
-        "logo": "https://i.imgur.com/507piHp.png",
-        "id": "4KidsTV.dz@SD",
-        "group": "Kids",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
-        "category": "kids"
-      },
-      {
         "name": "13 Kids (1080p)",
         "logo": "https://i.imgur.com/8WJUbSD.png",
         "id": "13Kids.cl@SD",
@@ -2531,6 +2521,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8",
+        "category": "kids"
+      },
+      {
+        "name": "Arutz HaYeladim (720p)",
+        "logo": "https://i.imgur.com/n1KusFW.png",
+        "id": "ArutzHaYeladim.il@SD",
+        "group": "Kids",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8",
         "category": "kids"
       },
       {
@@ -2892,16 +2892,6 @@
         "category": "general"
       },
       {
-        "name": "2M MENA (576p)",
-        "logo": "https://i.imgur.com/PJYTfHi.png",
-        "id": "2MMENA.ma@SD",
-        "group": "General",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
-        "category": "general"
-      },
-      {
         "name": "2M Monde (360p)",
         "logo": "https://i.imgur.com/MvpntzA.png",
         "id": "2MMonde.ma@SD",
@@ -2979,6 +2969,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://316hls.wns.live/hls/stream.m3u8",
+        "category": "general"
+      },
+      {
+        "name": "5tv (608p)",
+        "logo": "https://i.imgur.com/mSn7ACs.png",
+        "id": "5tv.ar@SD",
+        "group": "General",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
         "category": "general"
       }
     ]
