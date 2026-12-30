@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:53:52.395Z",
+  "updated": "2026-12-30T03:53:32.588Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -41,16 +41,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://stream.7info.net/live/7info/index.m3u8",
-        "category": "news"
-      },
-      {
-        "name": "7 News (720p)",
-        "logo": "https://i.imgur.com/PTl92P5.png",
-        "id": "7News.pk@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://sscsott.com/7news/live/index.m3u8",
         "category": "news"
       },
       {
@@ -151,6 +141,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://30a-tv.com/ln.m3u8",
+        "category": "news"
+      },
+      {
+        "name": "92 News HD (720p)",
+        "logo": "https://i.imgur.com/eqKrL9S.png",
+        "id": "92NewsHD.pk@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8",
         "category": "news"
       },
       {
@@ -524,15 +524,6 @@
         "category": "science"
       },
       {
-        "name": "Great Performances",
-        "url": "https://www.themoviedb.org/tv/10029",
-        "logo": "https://image.tmdb.org/t/p/w92/1RD6s6KEbX36Cb99pAoWmU8gkwh.jpg",
-        "desc": "The best in the performing arts from across America and around the world including a diverse programming portfolio of cl",
-        "source": "tmdb",
-        "type": "info",
-        "category": "science"
-      },
-      {
         "name": "Mitsuaki Iwago's World “Cats” Travelogue",
         "url": "https://www.themoviedb.org/tv/82203",
         "logo": "https://image.tmdb.org/t/p/w92/qqHlu5KUWCEvEFBgnKQKJ2TRsZi.jpg",
@@ -555,6 +546,15 @@
         "url": "https://www.themoviedb.org/tv/5675",
         "logo": "https://image.tmdb.org/t/p/w92/2559yxjK49kF9sL8mdIEp757VpK.jpg",
         "desc": "Current affairs programme, featuring interviews and investigative reports on a wide variety of subjects.",
+        "source": "tmdb",
+        "type": "info",
+        "category": "science"
+      },
+      {
+        "name": "Great Performances",
+        "url": "https://www.themoviedb.org/tv/10029",
+        "logo": "https://image.tmdb.org/t/p/w92/1RD6s6KEbX36Cb99pAoWmU8gkwh.jpg",
+        "desc": "The best in the performing arts from across America and around the world including a diverse programming portfolio of cl",
         "source": "tmdb",
         "type": "info",
         "category": "science"
@@ -955,16 +955,6 @@
         "category": "music"
       },
       {
-        "name": "8XM",
-        "logo": "https://i.imgur.com/KLrfKRn.png",
-        "id": "8XM.pk@HD",
-        "group": "Music",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8",
-        "category": "music"
-      },
-      {
         "name": "9X Jalwa (1080p)",
         "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png",
         "id": "9XJalwa.in@SD",
@@ -1022,6 +1012,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8",
+        "category": "music"
+      },
+      {
+        "name": "30A Music (720p)",
+        "logo": "https://i.imgur.com/gNWg9tl.png",
+        "id": "30AMusic.us@SD",
+        "group": "Music",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://30a-tv.com/music.m3u8",
         "category": "music"
       },
       {
@@ -1818,16 +1818,6 @@
         "category": "politics"
       },
       {
-        "name": "7 News (720p)",
-        "logo": "https://i.imgur.com/PTl92P5.png",
-        "id": "7News.pk@SD",
-        "group": "News",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://sscsott.com/7news/live/index.m3u8",
-        "category": "politics"
-      },
-      {
         "name": "9 Plus News (1080p)",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/9plusnews.png",
         "id": "9PlusNews.in@SD",
@@ -1925,6 +1915,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://30a-tv.com/ln.m3u8",
+        "category": "politics"
+      },
+      {
+        "name": "92 News HD (720p)",
+        "logo": "https://i.imgur.com/eqKrL9S.png",
+        "id": "92NewsHD.pk@SD",
+        "group": "News",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8",
         "category": "politics"
       },
       {
