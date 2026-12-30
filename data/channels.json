@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:53:32.588Z",
+  "updated": "2026-12-30T13:15:47.006Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -542,19 +542,19 @@
         "category": "science"
       },
       {
-        "name": "Panorama",
-        "url": "https://www.themoviedb.org/tv/5675",
-        "logo": "https://image.tmdb.org/t/p/w92/2559yxjK49kF9sL8mdIEp757VpK.jpg",
-        "desc": "Current affairs programme, featuring interviews and investigative reports on a wide variety of subjects.",
+        "name": "Great Performances",
+        "url": "https://www.themoviedb.org/tv/10029",
+        "logo": "https://image.tmdb.org/t/p/w92/1RD6s6KEbX36Cb99pAoWmU8gkwh.jpg",
+        "desc": "The best in the performing arts from across America and around the world including a diverse programming portfolio of cl",
         "source": "tmdb",
         "type": "info",
         "category": "science"
       },
       {
-        "name": "Great Performances",
-        "url": "https://www.themoviedb.org/tv/10029",
-        "logo": "https://image.tmdb.org/t/p/w92/1RD6s6KEbX36Cb99pAoWmU8gkwh.jpg",
-        "desc": "The best in the performing arts from across America and around the world including a diverse programming portfolio of cl",
+        "name": "Bura Tamori",
+        "url": "https://www.themoviedb.org/tv/106411",
+        "logo": "https://image.tmdb.org/t/p/w92/mrETySjFspTfXiKqVXIY944bYK8.jpg",
+        "desc": "Bura Tamori (ブラタモリ, sometimes stylized as \"BURATAMORI\")）is a Japanese weekly geological TV series broadcast domestically",
         "source": "tmdb",
         "type": "info",
         "category": "science"
@@ -1706,6 +1706,16 @@
         "category": "travel"
       },
       {
+        "name": "Global Travel Channel",
+        "logo": "https://i.imgur.com/7qpMDZx.png",
+        "id": "GlobalTravelChannel.cn@SD",
+        "group": "Travel",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8",
+        "category": "travel"
+      },
+      {
         "name": "GoTraveler (720p) [Geo-blocked]",
         "logo": "https://i.imgur.com/IaRcN1G.png",
         "id": "GoTraveler.us@SD",
@@ -1763,16 +1773,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
-        "category": "travel"
-      },
-      {
-        "name": "Maldives TV (720p)",
-        "logo": "https://i.imgur.com/Zl2FmFC.png",
-        "id": "MaldivesTV.mv@SD",
-        "group": "Travel",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://lana.psm.mv/live/mtv.m3u8",
         "category": "travel"
       }
     ],
