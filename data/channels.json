@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:16:27.870Z",
+  "updated": "2027-01-01T14:01:04.680Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -2161,7 +2161,7 @@
       },
       {
         "name": "Bloomberg TV + (2160p)",
-        "logo": "https://i.imgur.com/OuogLHx.png",
+        "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
         "id": "BloombergTV.us@Plus",
         "group": "Business",
         "source": "iptv-org",
@@ -2465,7 +2465,7 @@
       },
       {
         "name": "Afarin TV (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/6MnXD7g.png",
+        "logo": "https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png",
         "id": "AfarinTV.iq@SD",
         "group": "Kids",
         "source": "iptv-org",
@@ -2570,6 +2570,15 @@
         "category": "kids"
       },
       {
+        "name": "GG Bond",
+        "url": "https://www.themoviedb.org/tv/217772",
+        "logo": "https://image.tmdb.org/t/p/w92/9XC8xxZU01ZMtilejudKuJtPHbV.jpg",
+        "desc": "",
+        "source": "tmdb",
+        "type": "info",
+        "category": "kids"
+      },
+      {
         "name": "Beyblade Burst",
         "url": "https://www.themoviedb.org/tv/67667",
         "logo": "https://image.tmdb.org/t/p/w92/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
@@ -2583,15 +2592,6 @@
         "url": "https://www.themoviedb.org/tv/46392",
         "logo": "https://image.tmdb.org/t/p/w92/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
         "desc": "A mysterious organization is interested in fledging duelist Shobu Kirifuda's ability to bring Duel Master creatures to l",
-        "source": "tmdb",
-        "type": "info",
-        "category": "kids"
-      },
-      {
-        "name": "GG Bond",
-        "url": "https://www.themoviedb.org/tv/217772",
-        "logo": "https://image.tmdb.org/t/p/w92/9XC8xxZU01ZMtilejudKuJtPHbV.jpg",
-        "desc": "",
         "source": "tmdb",
         "type": "info",
         "category": "kids"
