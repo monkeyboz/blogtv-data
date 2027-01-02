@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:57:11.934Z",
+  "updated": "2027-01-02T03:50:01.706Z",
   "version": "1.0",
   "categories": {
     "news": [
@@ -621,23 +621,13 @@
         "category": "history"
       },
       {
-        "name": "ARD-alpha (720p)",
+        "name": "ARD-alpha (720p) [Not 24/7]",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
         "id": "ARDalpha.de@SD",
         "group": "Education",
         "source": "iptv-org",
         "type": "live",
-        "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
-        "category": "history"
-      },
-      {
-        "name": "like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Education\",ARD-alpha HD (576p) [Geo-blocked]",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
-        "id": "ARDalpha.de@HD",
-        "group": "Education",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
+        "url": "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8",
         "category": "history"
       },
       {
@@ -697,7 +687,7 @@
         "group": "Education",
         "source": "iptv-org",
         "type": "live",
-        "url": "http://45.177.114.115/CANAL_EDUCACAO/index.m3u8",
+        "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8",
         "category": "history"
       },
       {
@@ -718,6 +708,16 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8",
+        "category": "history"
+      },
+      {
+        "name": "CCTV-7 (720p)",
+        "logo": "https://i.imgur.com/CKcPMQC.png",
+        "id": "CCTV7.cn@SD",
+        "group": "Education",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
         "category": "history"
       }
     ],
@@ -1139,16 +1139,6 @@
         "category": "entertainment"
       },
       {
-        "name": "5Action (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png",
-        "id": "5Action.uk@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://94.130.33.171:8089/54/index.m3u8",
-        "category": "entertainment"
-      },
-      {
         "name": "5 Plus (720p)",
         "logo": "https://i.imgur.com/4EHL2mH.png",
         "id": "5Plus.mm@SD",
@@ -1156,26 +1146,6 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://mmtvs.exliatycl.online/5plus/stream.m3u8",
-        "category": "entertainment"
-      },
-      {
-        "name": "5STAR (1080p)",
-        "logo": "https://i.imgur.com/PI11s9s.png",
-        "id": "5STAR.uk@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://94.130.33.171:8089/31/index.m3u8",
-        "category": "entertainment"
-      },
-      {
-        "name": "5USA (1080p)",
-        "logo": "https://i.imgur.com/Pi7so2l.png",
-        "id": "5USA.uk@SD",
-        "group": "Entertainment",
-        "source": "iptv-org",
-        "type": "live",
-        "url": "http://94.130.33.171:8089/32/index.m3u8",
         "category": "entertainment"
       },
       {
@@ -1246,6 +1216,36 @@
         "source": "iptv-org",
         "type": "live",
         "url": "https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8",
+        "category": "entertainment"
+      },
+      {
+        "name": "20 (1080p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png",
+        "id": "20.it@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
+        "category": "entertainment"
+      },
+      {
+        "name": "30A Sidewalks (720p)",
+        "logo": "https://i.imgur.com/HSdwqZN.png",
+        "id": "30ASidewalks.us@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://30a-tv.com/sidewalks.m3u8",
+        "category": "entertainment"
+      },
+      {
+        "name": "30A Television Channel (720p)",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHiYfIB01K44LIBG81aEGAmDuIWw8MA0f2w&s",
+        "id": "30ATelevisionChannel.us@SD",
+        "group": "Entertainment",
+        "source": "iptv-org",
+        "type": "live",
+        "url": "https://30a-tv.com/feeds/masters/30atv.m3u8",
         "category": "entertainment"
       },
       {
